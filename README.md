@@ -31,17 +31,18 @@ Daily TIL: learning networking, Linux, cloud and C++/C# with Claude as a study p
 ### 최근 5일
 | 날짜 | 주제 |
 |---|---|
+| 2026-12-02 | [오픽 (CCNA 강의·덤프·복습은 이어서 진행 예정)](ccna/2026-12-02-opic-daily.md) |
 | 2026-12-01 | [CCNA 개념(PortFast), CCNA 덤프 오답, C++ 문자열(Ch9), 복습](ccna/2026-12-01-portfast-string-wrong-concepts.md) |
 | 2026-11-30 | [오픽, CCNA 덤프 오답, 복습(HSRP 반복 오답 탈출)](ccna/2026-11-30-ccna-dump-wrong-concepts.md) |
 | 2026-11-29 | [오픽, CCNA 덤프 오답(반복 오답 재발)](ccna/2026-11-29-ccna-dump-wrong-concepts.md) |
 | 2026-11-28 | [CCNA 개념(STP), CCNA 덤프 오답, C++ 벡터(Ch8), 복습](cpp/2026-11-28-stp-vector-wrong-concepts.md) |
-| 2026-11-27 | [오픽, CCNA 덤프 오답](ccna/2026-11-27-ccna-dump-wrong-concepts.md) |
 
 <details>
 <summary>이전 기록 보기 (클릭)</summary>
 
 | 날짜 | 주제 |
 |---|---|
+| 2026-11-27 | [오픽, CCNA 덤프 오답](ccna/2026-11-27-ccna-dump-wrong-concepts.md) |
 | 2026-11-26 | [CCNA 개념(VLAN 호핑), CCNA 덤프 오답, 복습](ccna/2026-11-26-vlan-hopping-wrong-concepts.md) |
 | 2026-11-25 | [CCNA 개념(트렁킹), CCNA 덤프 오답, 복습](ccna/2026-11-25-trunking-wrong-concepts.md) |
 | 2026-11-24 | [CCNA 개념 커리큘럼 시작(VLAN 기초), CCNA 덤프 오답](ccna/2026-11-24-vlan-basics-wrong-concepts.md) |
