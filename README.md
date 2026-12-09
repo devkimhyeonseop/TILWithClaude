@@ -31,7 +31,7 @@ Daily TIL: learning networking, Linux, cloud and C++/C# with Claude as a study p
 ### 최근 5일
 | 날짜 | 주제 |
 |---|---|
-| 2026-12-09 | [오픽, CCNA 덤프/복습(VoIP·방화벽·컨트롤플레인 교정)](ccna/2026-12-09-collision-broadcast-domain-wrong-concepts.md) |
+| 2026-12-09 | [오픽, CCNA 강의 12강 완료(섹션3 퀴즈 100점), 덤프/복습](ccna/2026-12-09-collision-broadcast-domain-wrong-concepts.md) |
 | 2026-12-08 | [오픽, CCNA 덤프 오답, 복습(방화벽 기능 정착)](ccna/2026-12-08-opic-daily.md) |
 | 2026-12-07 | [오픽, CCNA 덤프 오답, 복습(VoIP VLAN 반복 오답)](ccna/2026-12-07-voip-portfast-wrong-concepts.md) |
 | 2026-12-06 | [오픽 (CCNA 강의·덤프·C++·복습은 12/7로 이월)](ccna/2026-12-06-opic-daily.md) |
