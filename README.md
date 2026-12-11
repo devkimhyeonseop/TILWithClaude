@@ -31,17 +31,18 @@ Daily TIL: learning networking, Linux, cloud and C++/C# with Claude as a study p
 ### 최근 5일
 | 날짜 | 주제 |
 |---|---|
+| 2026-12-11 | [오픽, CCNA 덤프 4/10, 복습 3/5(컨트롤플레인·서브넷마스크·SDN컨트롤러 2연속 정답), C++ 시험까지 중단](ccna/2026-12-11-control-data-plane-longest-prefix-wrong-concepts.md) |
 | 2026-12-10 | [오픽, CCNA 덤프 오답, 복습 5/5(DHCP릴레이·서브넷마스크 정착 후보)](ccna/2026-12-10-dhcp-relay-stabilized-wrong-concepts.md) |
 | 2026-12-09 | [오픽, CCNA 강의 12강 완료(섹션3 퀴즈 100점), 덤프/복습](ccna/2026-12-09-collision-broadcast-domain-wrong-concepts.md) |
 | 2026-12-08 | [오픽, CCNA 덤프 오답, 복습(방화벽 기능 정착)](ccna/2026-12-08-opic-daily.md) |
 | 2026-12-07 | [오픽, CCNA 덤프 오답, 복습(VoIP VLAN 반복 오답)](ccna/2026-12-07-voip-portfast-wrong-concepts.md) |
-| 2026-12-06 | [오픽 (CCNA 강의·덤프·C++·복습은 12/7로 이월)](ccna/2026-12-06-opic-daily.md) |
 
 <details>
 <summary>이전 기록 보기 (클릭)</summary>
 
 | 날짜 | 주제 |
 |---|---|
+| 2026-12-06 | [오픽 (CCNA 강의·덤프·C++·복습은 12/7로 이월)](ccna/2026-12-06-opic-daily.md) |
 | 2026-12-05 | [오픽, 복습(PortFast·Policing/Shaping 정착)](ccna/2026-12-05-policing-shaping-wrong-concepts.md) |
 | 2026-12-04 | [CCNA 강의(섹션2 완료), CCNA 덤프 오답, 복습 총정리(PortFast 정착)](ccna/2026-12-04-portfast-stabilized-wrong-concepts.md) |
 | 2026-12-03 | [오픽 (CCNA 강의·덤프·복습은 이어서 진행 예정)](ccna/2026-12-03-opic-daily.md) |
