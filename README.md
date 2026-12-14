@@ -31,7 +31,7 @@ Daily TIL: learning networking, Linux, cloud and C++/C# with Claude as a study p
 ### 최근 5일
 | 날짜 | 주제 |
 |---|---|
-| 2026-12-14 | [오픽, 네트워크관리사 2급 실기 재응시 준비 재개(CCNA와 병행 시작)](network/2026-12-14-netadmin-retake-opic.md) |
+| 2026-12-14 | [오픽, 네관 실기 재개, 새 영어 CCNA 덤프 7/20+1/5, 컨트롤플레인·서브넷설계 재발](ccna/2026-12-14-new-bank-controlplane-subnet-design-wrong-concepts.md) |
 | 2026-12-11 | [오픽, CCNA 덤프 4/10, 복습 3/5(컨트롤플레인·서브넷마스크·SDN컨트롤러 2연속 정답), C++ 시험까지 중단](ccna/2026-12-11-control-data-plane-longest-prefix-wrong-concepts.md) |
 | 2026-12-10 | [오픽, CCNA 덤프 오답, 복습 5/5(DHCP릴레이·서브넷마스크 정착 후보)](ccna/2026-12-10-dhcp-relay-stabilized-wrong-concepts.md) |
 | 2026-12-09 | [오픽, CCNA 강의 12강 완료(섹션3 퀴즈 100점), 덤프/복습](ccna/2026-12-09-collision-broadcast-domain-wrong-concepts.md) |
