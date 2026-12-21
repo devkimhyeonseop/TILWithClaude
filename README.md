@@ -31,17 +31,18 @@ Daily TIL: learning networking, Linux, cloud and C++/C# with Claude as a study p
 ### 최근 5일
 | 날짜 | 주제 |
 |---|---|
+| 2026-12-21 | [오픽, 네관 실기, 복습 1/5(REST GET만 정답, 나머지 4개는 선택규칙으로 재설명), CCNA는 이어서](ccna/2026-12-21-review-1of5-mnemonic-retry.md) |
 | 2026-12-20 | [오픽, 네관 실기, CCNA 30문제 8/30(컨트롤/데이터플레인·FHRP·REST GET 등 반복 오답 다수)](ccna/2026-12-20-ccna-30-controller-vs-dataplane-recurring.md) |
 | 2026-12-15 | [오픽, 네관 실기, 자체 복습 1/5(DHCP릴레이 처음 정답, 최장프리픽스·컨트롤플레인 계속 불안정)](ccna/2026-12-15-dhcp-relay-first-correct-review.md) |
 | 2026-12-14 | [오픽, 네관 실기 재개, 새 영어 CCNA 덤프 7/20+1/5, 컨트롤플레인·서브넷설계 재발](ccna/2026-12-14-new-bank-controlplane-subnet-design-wrong-concepts.md) |
 | 2026-12-11 | [오픽, CCNA 덤프 4/10, 복습 3/5(컨트롤플레인·서브넷마스크·SDN컨트롤러 2연속 정답), C++ 시험까지 중단](ccna/2026-12-11-control-data-plane-longest-prefix-wrong-concepts.md) |
-| 2026-12-10 | [오픽, CCNA 덤프 오답, 복습 5/5(DHCP릴레이·서브넷마스크 정착 후보)](ccna/2026-12-10-dhcp-relay-stabilized-wrong-concepts.md) |
 
 <details>
 <summary>이전 기록 보기 (클릭)</summary>
 
 | 날짜 | 주제 |
 |---|---|
+| 2026-12-10 | [오픽, CCNA 덤프 오답, 복습 5/5(DHCP릴레이·서브넷마스크 정착 후보)](ccna/2026-12-10-dhcp-relay-stabilized-wrong-concepts.md) |
 | 2026-12-09 | [오픽, CCNA 강의 12강 완료(섹션3 퀴즈 100점), 덤프/복습](ccna/2026-12-09-collision-broadcast-domain-wrong-concepts.md) |
 | 2026-12-08 | [오픽, CCNA 덤프 오답, 복습(방화벽 기능 정착)](ccna/2026-12-08-opic-daily.md) |
 | 2026-12-07 | [오픽, CCNA 덤프 오답, 복습(VoIP VLAN 반복 오답)](ccna/2026-12-07-voip-portfast-wrong-concepts.md) |
